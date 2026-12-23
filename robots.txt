@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://waelelshalpy2026.github.io/shalbay-stor-farah/sitemap.xml
